@@ -1,6 +1,8 @@
 import { json, redirect } from '@remix-run/node';
 import type { ActionFunction } from '@remix-run/node';
-import { getSession } from '~/lib/auth/session.server';
+import { getSessionTokenFromRequest } from '~/lib/auth/cookies';
+import { getSessionByToken } from '~/lib/auth/session';
+import { getUserById } from '~/lib/db/users';
 import {
   getPublishedPost,
   createPostLocale,
@@ -18,8 +20,19 @@ export const action: ActionFunction = async ({ request, params }) => {
     return json({ error: 'Method not allowed' }, { status: 405 });
   }
 
-  const session = await getSession(request.headers.get('Cookie'));
-  if (!session?.user?.id) {
+  // Check authentication
+  const sessionToken = getSessionTokenFromRequest(request);
+  if (!sessionToken) {
+    return json({ error: 'Unauthorized' }, { status: 401 });
+  }
+
+  const session = await getSessionByToken(sessionToken);
+  if (!session) {
+    return json({ error: 'Unauthorized' }, { status: 401 });
+  }
+
+  const user = await getUserById(session.user_id);
+  if (!user) {
     return json({ error: 'Unauthorized' }, { status: 401 });
   }
 
@@ -42,7 +55,7 @@ export const action: ActionFunction = async ({ request, params }) => {
     }
 
     // Check ownership
-    if (post.author_id !== session.user.id) {
+    if (post.author_id !== user.id) {
       return json({ error: 'Unauthorized' }, { status: 403 });
     }
 
