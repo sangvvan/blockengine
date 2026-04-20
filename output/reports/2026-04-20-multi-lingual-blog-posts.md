@@ -9,3 +9,9 @@ You've hit your limit · resets 6pm (Asia/Saigon)
 ## Phase 3.5 — Design mockups validated
 You've hit your limit · resets 6pm (Asia/Saigon)
 
+## Phase 4 — Implementation
+You've hit your limit · resets 6pm (Asia/Saigon)
+
+## Phase 5 — QA
+You've hit your limit · resets 6pm (Asia/Saigon)
+
