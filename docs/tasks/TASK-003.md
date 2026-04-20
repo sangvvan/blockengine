@@ -9,7 +9,7 @@ created_at   : 2026-04-20
 estimate     : 1h
 
 ## Description
-Create database helper functions in `app/lib/db/users.ts` to support Google OAuth registration. Implement user lookup by google_id and user creation from Google profile data.
+Create database helper functions in `app/lib/db/users.ts` to support Google OAuth registration. Implement user lookup by google_id and user creation from Google profile data. **Depends on: TASK-021 (adds google_id column to users table)**
 
 ## Acceptance Criteria
 - [ ] File created: `app/lib/db/users.ts`

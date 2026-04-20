@@ -7,6 +7,7 @@ assigned_to  : QA Agent
 status       : pending
 created_at   : 2026-04-20
 estimate     : 3h
+depends_on   : TASK-001 (schema), TASK-002, TASK-003, TASK-004, TASK-005, TASK-006, TASK-007, TASK-008, TASK-009, TASK-010
 
 ## Description
 Create comprehensive QA test plan in `docs/qa/REQ-001-test-plan.md` and implement E2E tests using Playwright covering all registration and avatar upload flows. Tests verify acceptance criteria for all three user stories.

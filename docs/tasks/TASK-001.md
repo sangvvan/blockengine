@@ -9,15 +9,15 @@ created_at   : 2026-04-20
 estimate     : 1h
 
 ## Description
-Create initial PostgreSQL migration file for users and sessions tables. This migration establishes the core authentication schema needed for both Google OAuth and email registration flows.
+Verify initial PostgreSQL migration file for users and sessions tables. This migration establishes the core authentication schema needed for both Google OAuth and email registration flows. Additional schema changes (google_id column, activated_at column, validation_tokens table) are handled in TASK-021 (see ADR-005).
 
 ## Acceptance Criteria
-- [ ] Migration file created: `db/migrations/20260420_create_users_and_sessions_tables.sql`
-- [ ] `users` table has: id (UUID), email (unique), name, password_hash (nullable), avatar_url, role (default 'user'), locale (default 'en'), google_id (nullable, unique), created_at, updated_at
-- [ ] `sessions` table has: id (UUID), user_id (FK to users), token (unique), expires_at, created_at
-- [ ] Proper indexes on email, google_id, user_id (FK)
-- [ ] Migration is idempotent (CREATE IF NOT EXISTS)
-- [ ] Constraints: email not null, role check constraint, unique (email) where google_id is null (allow duplicates if OAuth only)
+- [ ] Verify migration file exists: `db/migrations/001_initial_schema.sql`
+- [ ] `users` table has: id (UUID), email (unique), name, password_hash (nullable), avatar_url, role (default 'user'), locale (default 'en'), created_at, updated_at ✓
+- [ ] `sessions` table has: id (UUID), user_id (FK to users), token (unique), expires_at, created_at ✓
+- [ ] Proper indexes on email, user_id (FK) ✓
+- [ ] Migration is idempotent ✓
+- [ ] **NOTE**: google_id and activated_at columns added via TASK-021 (see ADR-005)
 
 ## Subtasks
 - [ ] Design schema based on CLAUDE.md and ADR-001

@@ -4,10 +4,11 @@
 id           : TASK-005
 traces_to    : US-002
 assigned_to  : Backend Agent
-status       : done
+status       : done_pending_TASK-021
 created_at   : 2026-04-20
 completed_at : 2026-04-20
 estimate     : 2h
+note         : Code implementation complete; integration requires TASK-021 schema updates (validation_tokens table)
 
 ## Description
 Create Remix action in `app/routes/auth/register.tsx` that handles email registration form submission. This action hashes the password using bcrypt (per ADR-002), stores the account with validation pending, generates an email validation token, and sends a validation email.

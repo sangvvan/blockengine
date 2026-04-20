@@ -4,9 +4,11 @@
 
 | REQ     | US     | TASK | Agent    | Status | QA |
 |---------|--------|------|----------|--------|------|
+| REQ-001 | US-001 | TASK-021 | Backend | pending | — |
 | REQ-001 | US-001 | TASK-001 | Backend | pending | plan created |
 | REQ-001 | US-001 | TASK-002 | Frontend | done | plan created |
 | REQ-001 | US-001 | TASK-003 | Backend | pending | plan created |
+| REQ-001 | US-002 | TASK-021 | Backend | pending | — |
 | REQ-001 | US-002 | TASK-004 | Frontend | done | plan created |
 | REQ-001 | US-002 | TASK-005 | Backend | done | plan created |
 | REQ-001 | US-002 | TASK-006 | Backend | done | plan created |
@@ -14,7 +16,7 @@
 | REQ-001 | US-003 | TASK-007 | Backend | pending | plan created |
 | REQ-001 | US-003 | TASK-008 | Frontend | pending | plan created |
 | REQ-001 | US-003 | TASK-009 | Frontend | done | plan created |
-| REQ-001 | — | TASK-011 | QA | in_progress | in_progress |
+| REQ-001 | — | TASK-011 | QA | pending | plan created |
 | REQ-002 | US-004 | —    | Frontend | todo   | —  |
 | REQ-002 | US-005 | —    | Backend  | todo   | —  |
 | REQ-003 | US-006 | —    | Frontend | todo   | —  |
@@ -54,4 +56,4 @@
 
 Requirements : 8 active
 User Stories : 19 total (3 created for REQ-001, 4 created for REQ-008, 12 pending)
-Tasks        : 20 (REQ-001 complete with 11 tasks, REQ-008 complete with 9 tasks, remaining REQs pending)
+Tasks        : 21 (REQ-001 with 12 tasks, REQ-008 complete with 9 tasks, remaining REQs pending)
