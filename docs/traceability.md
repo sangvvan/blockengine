@@ -27,6 +27,15 @@
 | REQ-006 | US-013 | —    | Frontend | todo   | —  |
 | REQ-007 | US-014 | —    | Frontend | todo   | —  |
 | REQ-007 | US-015 | —    | Frontend | todo   | —  |
+| REQ-008 | US-016 | TASK-012 | Backend  | pending | plan created |
+| REQ-008 | US-016 | TASK-013 | Frontend | pending | plan created |
+| REQ-008 | US-017 | TASK-014 | Backend  | pending | plan created |
+| REQ-008 | US-017 | TASK-015 | Frontend | pending | plan created |
+| REQ-008 | US-018 | TASK-016 | Backend  | pending | plan created |
+| REQ-008 | US-018 | TASK-017 | Frontend | pending | plan created |
+| REQ-008 | US-019 | TASK-018 | Backend  | pending | plan created |
+| REQ-008 | US-019 | TASK-019 | Frontend | pending | plan created |
+| REQ-008 | —     | TASK-020 | QA       | pending | plan created |
 
 ## Requirements Version History
 
@@ -39,9 +48,10 @@
 | REQ-005 | (none)     | active | —             |
 | REQ-006 | (none)     | active | —             |
 | REQ-007 | (none)     | active | —             |
+| REQ-008 | (none)     | active | —             |
 
 ## Coverage Summary
 
-Requirements : 7 active
-User Stories : 15 total (3 created for REQ-001, 12 pending)
-Tasks        : 11 (REQ-001 complete, remaining REQs pending)
+Requirements : 8 active
+User Stories : 19 total (3 created for REQ-001, 4 created for REQ-008, 12 pending)
+Tasks        : 20 (REQ-001 complete with 11 tasks, REQ-008 complete with 9 tasks, remaining REQs pending)
