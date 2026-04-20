@@ -27,15 +27,15 @@
 | REQ-006 | US-013 | —    | Frontend | todo   | —  |
 | REQ-007 | US-014 | —    | Frontend | todo   | —  |
 | REQ-007 | US-015 | —    | Frontend | todo   | —  |
-| REQ-008 | US-016 | TASK-012 | Backend  | done | plan created |
-| REQ-008 | US-016 | TASK-013 | Frontend | pending | plan created |
-| REQ-008 | US-017 | TASK-014 | Backend  | done | plan created |
-| REQ-008 | US-017 | TASK-015 | Frontend | pending | plan created |
-| REQ-008 | US-018 | TASK-016 | Backend  | pending | plan created |
-| REQ-008 | US-018 | TASK-017 | Frontend | pending | plan created |
-| REQ-008 | US-019 | TASK-018 | Backend  | pending | plan created |
-| REQ-008 | US-019 | TASK-019 | Frontend | pending | plan created |
-| REQ-008 | —     | TASK-020 | QA       | pending | plan created |
+| REQ-008 | US-016 | TASK-012 | Backend  | done | ✓ test plan created |
+| REQ-008 | US-016 | TASK-013 | Frontend | pending | ✓ test plan created |
+| REQ-008 | US-017 | TASK-014 | Backend  | done | ✓ test plan created |
+| REQ-008 | US-017 | TASK-015 | Frontend | pending | ✓ test plan created |
+| REQ-008 | US-018 | TASK-016 | Backend  | pending | ✓ test plan created |
+| REQ-008 | US-018 | TASK-017 | Frontend | pending | ✓ test plan created |
+| REQ-008 | US-019 | TASK-018 | Backend  | pending | ✓ test plan created |
+| REQ-008 | US-019 | TASK-019 | Frontend | pending | ✓ test plan created |
+| REQ-008 | —     | TASK-020 | QA       | in_progress | test plans created (4 docs) |
 
 ## Requirements Version History
 
