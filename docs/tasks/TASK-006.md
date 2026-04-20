@@ -4,11 +4,11 @@
 id           : TASK-006
 traces_to    : US-002
 assigned_to  : Backend Agent
-status       : done_pending_TASK-021
+status       : done
 created_at   : 2026-04-20
 completed_at : 2026-04-20
 estimate     : 1.5h
-note         : Code implementation complete; integration requires TASK-021 schema updates (activated_at column)
+note         : TASK-021 schema already included in 001_initial_schema.sql migration
 
 ## Description
 Create `app/routes/auth/validate.tsx` route that validates email tokens sent in registration emails. When user clicks validation link, this route activates the account and redirects to login.

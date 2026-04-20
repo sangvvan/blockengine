@@ -4,9 +4,11 @@
 id           : TASK-008
 traces_to    : US-003
 assigned_to  : Frontend Agent (Remix)
-status       : pending
+status       : done
 created_at   : 2026-04-20
+completed_at : 2026-04-20
 estimate     : 1.5h
+note         : Components integrated into app/routes/user/profile.tsx
 
 ## Description
 Create React components for user profile with avatar display and upload form. Includes `app/components/ui/AvatarUpload.tsx` (form component) and `app/components/user/ProfileCard.tsx` (display component). These are pure components with no business logic.

@@ -4,9 +4,11 @@
 id           : TASK-007
 traces_to    : US-003
 assigned_to  : Backend Agent
-status       : pending
+status       : done
 created_at   : 2026-04-20
+completed_at : 2026-04-20
 estimate     : 1.5h
+note         : S3 helpers implemented in app/lib/storage/s3.ts
 
 ## Description
 Create helper functions in `app/lib/storage/s3.ts` for S3-compatible avatar uploads. Implement presigned URL generation, file validation, and avatar URL storage/deletion logic (per ADR-003).

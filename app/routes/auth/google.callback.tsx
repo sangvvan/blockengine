@@ -12,6 +12,15 @@ import { getSessionCookie } from '~/lib/auth/cookies';
  * Handles the OAuth callback from Google's authorization server
  * Exchanges the authorization code for an ID token, creates/retrieves user, and establishes session
  */
+
+export const meta = () => [
+  { title: 'Signing in — BlockEngine' },
+  {
+    name: 'description',
+    content: 'Processing your Google sign-in',
+  },
+];
+
 export const loader: LoaderFunction = async ({ request }) => {
   try {
     const url = new URL(request.url);
@@ -22,23 +31,23 @@ export const loader: LoaderFunction = async ({ request }) => {
     // Check for OAuth errors
     if (error) {
       console.error('Google OAuth error:', error);
-      return redirect(`/register?error=${encodeURIComponent(error)}`);
+      return redirect(`/auth/register?error=${encodeURIComponent(error)}`);
     }
 
     // Validate required parameters
     if (!code) {
-      return redirect('/register?error=missing_code');
+      return redirect('/auth/register?error=missing_code');
     }
 
     if (!state) {
-      return redirect('/register?error=missing_state');
+      return redirect('/auth/register?error=missing_state');
     }
 
     // NOTE: Full CSRF protection via state parameter requires Remix session middleware
     // For MVP, we validate that state parameter exists (security best practice)
     // Production: Store state in Remix session during registration flow, validate here
     if (!state) {
-      return redirect('/register?error=missing_state');
+      return redirect('/auth/register?error=missing_state');
     }
 
     // Exchange code for ID token
@@ -72,7 +81,7 @@ export const loader: LoaderFunction = async ({ request }) => {
     console.error('OAuth callback error:', error);
     const message =
       error instanceof Error ? error.message : 'Unknown error occurred';
-    return redirect(`/register?error=${encodeURIComponent(message)}`);
+    return redirect(`/auth/register?error=${encodeURIComponent(message)}`);
   }
 };
 

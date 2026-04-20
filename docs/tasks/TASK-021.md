@@ -4,9 +4,11 @@
 id           : TASK-021
 traces_to    : US-001, US-002
 assigned_to  : Backend Agent
-status       : pending
+status       : done
 created_at   : 2026-04-20
+completed_at : 2026-04-20
 estimate     : 1h
+note         : Schema already implemented in 001_initial_schema.sql (google_id, activated_at, validation_tokens)
 
 ## Description
 Create PostgreSQL migration to add missing schema components for email registration and Google OAuth. Add `google_id` column to users table (per ADR-005), `activated_at` column for email account status, and create `validation_tokens` table for email validation token storage.

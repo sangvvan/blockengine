@@ -4,9 +4,11 @@
 id           : TASK-003
 traces_to    : US-001
 assigned_to  : Backend Agent
-status       : pending
+status       : done
 created_at   : 2026-04-20
+completed_at : 2026-04-20
 estimate     : 1h
+note         : User helpers implemented in app/lib/db/users.ts (getUserByGoogleId, createUserFromGoogle)
 
 ## Description
 Create database helper functions in `app/lib/db/users.ts` to support Google OAuth registration. Implement user lookup by google_id and user creation from Google profile data. **Depends on: TASK-021 (adds google_id column to users table)**

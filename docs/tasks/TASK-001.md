@@ -4,9 +4,11 @@
 id           : TASK-001
 traces_to    : US-001, US-002
 assigned_to  : Backend Agent
-status       : pending
+status       : done
 created_at   : 2026-04-20
+completed_at : 2026-04-20
 estimate     : 1h
+note         : Schema verification complete - db/migrations/001_initial_schema.sql includes all required tables and indexes
 
 ## Description
 Verify initial PostgreSQL migration file for users and sessions tables. This migration establishes the core authentication schema needed for both Google OAuth and email registration flows. Additional schema changes (google_id column, activated_at column, validation_tokens table) are handled in TASK-021 (see ADR-005).

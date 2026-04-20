@@ -36,6 +36,14 @@ export interface ActionData {
   email?: string;
 }
 
+export const meta = () => [
+  { title: 'Sign Up — BlockEngine' },
+  {
+    name: 'description',
+    content: 'Create your BlockEngine account',
+  },
+];
+
 /**
  * Loader: Ensure user is not already logged in
  */
@@ -167,7 +175,7 @@ function RegistrationForm({ error, success, email }: ActionData) {
           </p>
           <p className="text-sm text-slate-500 dark:text-slate-500">
             Didn't receive the email? Check your spam folder or{' '}
-            <Link to="/register" className="text-violet-600 hover:underline">
+            <Link to="/auth/register" className="text-violet-600 hover:underline">
               try again
             </Link>
             .

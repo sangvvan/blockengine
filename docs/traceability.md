@@ -4,18 +4,18 @@
 
 | REQ     | US     | TASK | Agent    | Status | QA |
 |---------|--------|------|----------|--------|------|
-| REQ-001 | US-001 | TASK-021 | Backend | pending | — |
-| REQ-001 | US-001 | TASK-001 | Backend | pending | plan created |
-| REQ-001 | US-001 | TASK-002 | Frontend | done | plan created |
-| REQ-001 | US-001 | TASK-003 | Backend | pending | plan created |
-| REQ-001 | US-002 | TASK-021 | Backend | pending | — |
-| REQ-001 | US-002 | TASK-004 | Frontend | done | plan created |
-| REQ-001 | US-002 | TASK-005 | Backend | done | plan created |
-| REQ-001 | US-002 | TASK-006 | Backend | done | plan created |
-| REQ-001 | US-002 | TASK-010 | Frontend | done | plan created |
-| REQ-001 | US-003 | TASK-007 | Backend | pending | plan created |
-| REQ-001 | US-003 | TASK-008 | Frontend | pending | plan created |
-| REQ-001 | US-003 | TASK-009 | Frontend | done | plan created |
+| REQ-001 | US-001 | TASK-021 | Backend | done | ✓ |
+| REQ-001 | US-001 | TASK-001 | Backend | done | ✓ |
+| REQ-001 | US-001 | TASK-002 | Backend | done | ✓ |
+| REQ-001 | US-001 | TASK-003 | Backend | done | ✓ |
+| REQ-001 | US-002 | TASK-021 | Backend | done | ✓ |
+| REQ-001 | US-002 | TASK-004 | Backend | done | ✓ |
+| REQ-001 | US-002 | TASK-005 | Backend | done | ✓ |
+| REQ-001 | US-002 | TASK-006 | Backend | done | ✓ |
+| REQ-001 | US-002 | TASK-010 | Backend | done | ✓ |
+| REQ-001 | US-003 | TASK-007 | Backend | done | ✓ |
+| REQ-001 | US-003 | TASK-008 | Frontend | done | ✓ |
+| REQ-001 | US-003 | TASK-009 | Backend | done | ✓ |
 | REQ-001 | — | TASK-011 | QA | pending | plan created |
 | REQ-002 | US-004 | —    | Frontend | todo   | —  |
 | REQ-002 | US-005 | —    | Backend  | todo   | —  |

@@ -3,7 +3,7 @@
 ## Metadata
 id           : TASK-009
 traces_to    : US-003
-assigned_to  : Frontend Agent (Remix)
+assigned_to  : Backend Agent (Cloud)
 status       : done
 created_at   : 2026-04-20
 completed_at : 2026-04-20

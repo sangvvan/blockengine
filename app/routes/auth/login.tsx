@@ -24,6 +24,14 @@ export interface ActionData {
   error?: string;
 }
 
+export const meta = () => [
+  { title: 'Log In — BlockEngine' },
+  {
+    name: 'description',
+    content: 'Log in to your BlockEngine account',
+  },
+];
+
 /**
  * Loader: Redirect if already logged in
  */
@@ -76,6 +84,17 @@ export const action: ActionFunction = async ({ request }) => {
         {
           error:
             'This account was registered with Google. Please use "Sign in with Google" instead.',
+        },
+        { status: 400 }
+      );
+    }
+
+    // Check if email has been activated (for email-registered accounts)
+    if (!user.activated_at) {
+      return json<ActionData>(
+        {
+          error:
+            'Please verify your email before logging in. Check your inbox for the verification link.',
         },
         { status: 400 }
       );

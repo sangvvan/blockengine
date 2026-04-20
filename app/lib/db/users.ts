@@ -9,6 +9,7 @@ export interface User {
   role: 'user' | 'admin';
   locale: 'en' | 'vi';
   google_id: string | null;
+  activated_at: string | null;
   created_at: string;
   updated_at: string;
 }

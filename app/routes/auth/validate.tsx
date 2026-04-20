@@ -7,6 +7,15 @@ import { query } from '~/lib/db/client';
  * TASK-006: Email validation endpoint
  * Validates email tokens sent in registration emails and activates accounts
  */
+
+export const meta = () => [
+  { title: 'Verify Email — BlockEngine' },
+  {
+    name: 'description',
+    content: 'Verify your email address',
+  },
+];
+
 export const loader: LoaderFunction = async ({ request }) => {
   try {
     const url = new URL(request.url);

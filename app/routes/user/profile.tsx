@@ -41,6 +41,14 @@ export interface ActionData {
   timestamp?: number;
 }
 
+export const meta = () => [
+  { title: 'Profile — BlockEngine' },
+  {
+    name: 'description',
+    content: 'Manage your BlockEngine profile',
+  },
+];
+
 /**
  * Loader: Require authentication and return user profile
  */
