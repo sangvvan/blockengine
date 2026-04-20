@@ -205,3 +205,47 @@ Flagged      : Phase 3 output directory (output/local/) does not exist. No LM St
 
 **Overall Status:** PASSED (test plans meet all requirements)
 
+## Phase 6 — Pull Request
+PR: check GitHub
+## Phase 3.5 — Design briefs generated
+## Design Summary
+
+Platform       : web (Remix + Tailwind CSS)
+
+Specs created  : 
+- US-020 → docs/design/screens/US-020/brief.md (Registration form with email/password validation)
+- US-021 → docs/design/screens/US-021/brief.md (Google OAuth button + OAuth flow integration)
+- US-023 → docs/design/screens/US-023/brief.md (User profile page: view and edit)
+- US-024 → docs/design/screens/US-024/brief.md (Email verification page with resend)
+
+Briefs created : 4
+
+System updates : None (used existing design tokens from docs/design/system/tokens.md)
+
+Status         : PASSED
+
+All briefs reference the brand tokens (Primary #2563EB, font Inter, Tailwind breakpoints) and follow web HIG patterns (focus rings, keyboard navigation, WCAG 2.1 AA accessibility). Each brief includes platform-specific interaction patterns, component lists, and responsive design guidance. Ready for handoff to Frontend Agent or Claude Design.
+
+## Phase 3.5 — Design mockups validated
+## Design Summary
+
+**Platform**       : web
+
+**Specs created**  : None — no mockups available
+
+**Mockups**        : None
+
+**System updates** : None required (no mockups to validate against tokens)
+
+**Status**         : BLOCKED
+
+**Missing Mockups**:
+- US-020: Registration form with email/password, password strength feedback, success/error states
+- US-021: Registration page with Google OAuth button, divider, OAuth flow states
+- US-023: User profile page with edit mode, avatar upload, locale selector
+- US-024: Email verification page with token validation, success/error/expired/resend states
+
+All four briefs exist with detailed design requirements, but no `mockup.html` files have been created yet. Unable to extract specs, write notes, or validate token usage without mockup artifacts.
+
+**Next step**: Generate mockup.html files for each US and re-run spec extraction.
+
