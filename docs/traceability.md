@@ -1,0 +1,47 @@
+# Traceability Matrix — BlockEngine
+
+## Requirements → User Stories → Tasks
+
+| REQ     | US     | TASK | Agent    | Status | QA |
+|---------|--------|------|----------|--------|----|
+| REQ-001 | US-001 | TASK-001 | Backend | pending | —  |
+| REQ-001 | US-001 | TASK-002 | Frontend | pending | —  |
+| REQ-001 | US-001 | TASK-003 | Backend | pending | —  |
+| REQ-001 | US-002 | TASK-004 | Frontend | pending | —  |
+| REQ-001 | US-002 | TASK-005 | Backend | pending | —  |
+| REQ-001 | US-002 | TASK-006 | Backend | pending | —  |
+| REQ-001 | US-002 | TASK-010 | Frontend | pending | —  |
+| REQ-001 | US-003 | TASK-007 | Backend | pending | —  |
+| REQ-001 | US-003 | TASK-008 | Frontend | pending | —  |
+| REQ-001 | US-003 | TASK-009 | Frontend | pending | —  |
+| REQ-001 | — | TASK-011 | QA | pending | —  |
+| REQ-002 | US-004 | —    | Frontend | todo   | —  |
+| REQ-002 | US-005 | —    | Backend  | todo   | —  |
+| REQ-003 | US-006 | —    | Frontend | todo   | —  |
+| REQ-003 | US-007 | —    | Backend  | todo   | —  |
+| REQ-004 | US-008 | —    | Frontend | todo   | —  |
+| REQ-004 | US-009 | —    | Frontend | todo   | —  |
+| REQ-005 | US-010 | —    | Frontend | todo   | —  |
+| REQ-005 | US-011 | —    | Frontend | todo   | —  |
+| REQ-006 | US-012 | —    | Frontend | todo   | —  |
+| REQ-006 | US-013 | —    | Frontend | todo   | —  |
+| REQ-007 | US-014 | —    | Frontend | todo   | —  |
+| REQ-007 | US-015 | —    | Frontend | todo   | —  |
+
+## Requirements Version History
+
+| ID      | Supersedes | Status | Change Reason |
+|---------|------------|--------|---------------|
+| REQ-001 | (none)     | active | —             |
+| REQ-002 | (none)     | active | —             |
+| REQ-003 | (none)     | active | —             |
+| REQ-004 | (none)     | active | —             |
+| REQ-005 | (none)     | active | —             |
+| REQ-006 | (none)     | active | —             |
+| REQ-007 | (none)     | active | —             |
+
+## Coverage Summary
+
+Requirements : 7 active
+User Stories : 15 total (3 created for REQ-001, 12 pending)
+Tasks        : 11 (REQ-001 complete, remaining REQs pending)
