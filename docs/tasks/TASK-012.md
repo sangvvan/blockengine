@@ -5,8 +5,9 @@ id          : TASK-012
 traces_to   : US-016
 assigned_to : Backend Agent
 estimate    : 5 hours
-status      : pending
+status      : done
 created_at  : 2026-04-20
+completed_at: 2026-04-20
 
 ## Description
 Create the PostgreSQL schema for blog posts (`posts` table, `post_locales` table) and implement all database queries for creating, publishing, and retrieving posts with correct locale handling.

@@ -5,8 +5,9 @@ id          : TASK-014
 traces_to   : US-017
 assigned_to : Backend Agent
 estimate    : 5 hours
-status      : pending
+status      : done
 created_at  : 2026-04-20
+completed_at: 2026-04-20
 
 ## Description
 Integrate Gemini Flash AI for blog post translation, implement post_locales queries, and create translation action handler in Remix loader.
