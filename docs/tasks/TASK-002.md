@@ -4,8 +4,9 @@
 id           : TASK-002
 traces_to    : US-001
 assigned_to  : Frontend Agent (Remix)
-status       : pending
+status       : done
 created_at   : 2026-04-20
+completed_at : 2026-04-20
 estimate     : 2h
 
 ## Description

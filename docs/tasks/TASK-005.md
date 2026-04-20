@@ -4,8 +4,9 @@
 id           : TASK-005
 traces_to    : US-002
 assigned_to  : Backend Agent
-status       : pending
+status       : done
 created_at   : 2026-04-20
+completed_at : 2026-04-20
 estimate     : 2h
 
 ## Description
