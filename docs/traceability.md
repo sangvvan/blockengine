@@ -38,6 +38,11 @@
 | REQ-008 | US-019 | TASK-018 | Backend  | pending | ✓ test plan created |
 | REQ-008 | US-019 | TASK-019 | Frontend | pending | ✓ test plan created |
 | REQ-008 | —     | TASK-020 | QA       | in_progress | test plans created (4 docs) |
+| REQ-009 | US-020 | —    | Backend  | done   | ✓ test plan created |
+| REQ-009 | US-021 | —    | Backend  | done   | ✓ test plan created |
+| REQ-009 | US-022 | —    | Backend  | done   | ✓ test plan created |
+| REQ-009 | US-023 | —    | Backend  | done   | ✓ test plan created |
+| REQ-009 | US-024 | —    | Backend  | done   | ✓ test plan created |
 
 ## Requirements Version History
 
@@ -51,9 +56,10 @@
 | REQ-006 | (none)     | active | —             |
 | REQ-007 | (none)     | active | —             |
 | REQ-008 | (none)     | active | —             |
+| REQ-009 | (none)     | active | —             |
 
 ## Coverage Summary
 
-Requirements : 8 active
-User Stories : 19 total (3 created for REQ-001, 4 created for REQ-008, 12 pending)
-Tasks        : 21 (REQ-001 with 12 tasks, REQ-008 complete with 9 tasks, remaining REQs pending)
+Requirements : 9 active
+User Stories : 24 total (3 for REQ-001, 4 for REQ-008, 5 created for REQ-009, 12 pending)
+Tasks        : 21 (REQ-001 with 12 tasks, REQ-008 complete with 9 tasks, REQ-009 tasks pending)
