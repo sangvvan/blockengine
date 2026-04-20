@@ -1,3 +1,4 @@
+import * as React from 'react';
 import { LoaderFunction, ActionFunction, redirect, json } from '@remix-run/node';
 import { Form, useLoaderData, useActionData, useNavigation } from '@remix-run/react';
 import { z } from 'zod';
@@ -339,5 +340,3 @@ function ProfilePage() {
 }
 
 export default ProfilePage;
-
-import * as React from 'react';

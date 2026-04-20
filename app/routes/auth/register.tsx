@@ -1,3 +1,4 @@
+import * as React from 'react';
 import { LoaderFunction, ActionFunction, redirect, json } from '@remix-run/node';
 import { Form, useActionData, useNavigation, Link } from '@remix-run/react';
 import { z } from 'zod';
@@ -279,5 +280,3 @@ export default function RegisterRoute() {
   const actionData = useActionData<ActionData>();
   return <RegistrationForm {...actionData} />;
 }
-
-import * as React from 'react';

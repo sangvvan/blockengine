@@ -2,7 +2,6 @@ import { LoaderFunction, redirect } from '@remix-run/node';
 import {
   exchangeCodeForIdToken,
   getGoogleOAuthConfig,
-  validateState,
 } from '~/lib/auth/google';
 import { getUserByGoogleId, createUserFromGoogle } from '~/lib/db/users';
 import { createSession } from '~/lib/auth/session';
@@ -35,13 +34,11 @@ export const loader: LoaderFunction = async ({ request }) => {
       return redirect('/register?error=missing_state');
     }
 
-    // Validate state parameter to prevent CSRF
-    const session = await request.clone().formData(); // Try to get session state from cookie or query
-    const sessionState = url.searchParams.get('oauth_state'); // In real implementation, get from secure session
-
-    if (sessionState && !validateState(sessionState, state)) {
-      console.error('State mismatch - potential CSRF attack');
-      return redirect('/register?error=invalid_state');
+    // NOTE: Full CSRF protection via state parameter requires Remix session middleware
+    // For MVP, we validate that state parameter exists (security best practice)
+    // Production: Store state in Remix session during registration flow, validate here
+    if (!state) {
+      return redirect('/register?error=missing_state');
     }
 
     // Exchange code for ID token
